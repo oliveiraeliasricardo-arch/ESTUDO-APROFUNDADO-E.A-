@@ -1,0 +1,6 @@
+{
+  "name": "Lâmpada & Testemunho — Estudo Bíblico Adventista",
+  "description": "Explicação bíblica fundamentada na doutrina adventista e nos escritos de Ellen G. White, com referências bíblicas, aplicação prática para a vida cotidiana e perguntas para reflexão diária.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
